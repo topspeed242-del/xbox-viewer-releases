@@ -6,3 +6,5 @@ Installers and updates for Xbox Viewer for Windows, an app for playing an Xbox o
 - The installed app checks this page for new versions and updates itself.
 
 This repository holds only the release files. The source code is kept elsewhere.
+
+Copyright (c) 2026 topspeed242-del. All rights reserved; see [LICENSE](LICENSE).
