@@ -11,7 +11,7 @@ This repository holds the installers and updates only.
 
 1. Download **XboxViewerApp-win-Setup.exe** from the [latest release](https://github.com/topspeed242-del/xbox-viewer-releases/releases/latest) and run it.
 2. Windows may show "Windows protected your PC" because the app isn't code-signed yet: choose **More info › Run anyway**.
-3. The app installs for your Windows user only (no administrator needed), adds a Start menu shortcut and updates itself from this page.
+3. The app installs for your Windows user only (no administrator needed), adds a Start menu shortcut and updates itself from this page: a new version downloads in the background and installs the next time you open the app.
 
 Prefer no installer? Download **XboxViewerApp-win-Portable.zip**, unzip it anywhere and run `Xbox Viewer.exe`.
 
@@ -33,7 +33,8 @@ Needs Windows 10 or 11 (64-bit) and a DirectX 11 graphics card. Remote Play uses
 | Picture | Sharpening, edge smoothing, brightness, contrast, saturation, black level, picture fit, output resolution |
 | Remote Play | Xbox.com Remote Play in the app, with Better xCloud; the sign-in is kept |
 | Start screen | Status of the Xbox and the card, controller and battery, wake the Xbox |
-| Settings | Every option and every shortcut (S, or Ctrl+,) |
+| Settings | Every option and every shortcut (Ctrl+, anywhere, or S in Capture Card), plus open the app's folder, check for updates, reset |
+| Capture cards | Finds a known card by name, else any video device that isn't a PC camera; pick another in Settings › Capture Card. Reconnects when the card is plugged back in |
 
 ## Shortcuts
 
@@ -44,7 +45,7 @@ In Capture Card: G frame generation · U upscaling · O output size · I info ba
 
 - Xbox Viewer is not made by, endorsed by or affiliated with Microsoft. Xbox is a trademark of Microsoft.
 - Third-party software and licences: `THIRD-PARTY-NOTICES.txt` in the app's folder.
-- The app writes a small log and its settings to `%LOCALAPPDATA%\XboxViewer`. It sends nothing anywhere except to Xbox.com (Remote Play) and to this page (update check).
+- The app writes a small log and its settings to `%LOCALAPPDATA%\XboxViewer` (Settings › Start › Open the app's folder). It collects no usage data. It talks only to Xbox.com (Remote Play), to this page (update check), and, through Better xCloud inside Remote Play, to GitHub for Better xCloud's own update check (turn Better xCloud off in Settings › Remote Play to avoid that).
 
 This repository holds only the release files. The source code is kept elsewhere.
 
