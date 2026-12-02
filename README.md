@@ -11,7 +11,7 @@ This repository holds the installers and updates only.
 
 1. Download **XboxViewerApp-win-Setup.exe** from the [latest release](https://github.com/topspeed242-del/xbox-viewer-releases/releases/latest) and run it.
 2. Windows may show "Windows protected your PC" because the app isn't code-signed yet: choose **More info › Run anyway**.
-3. The app installs for your Windows user only (no administrator needed), adds a Start menu shortcut and updates itself from this page: a new version downloads in the background and installs the next time you open the app.
+3. The app installs for your Windows user only (no administrator needed), adds a Start menu shortcut and updates itself from this page: it looks for a new version when it opens and every 30 minutes, downloads it in the background, and installs it when you close the app, or at once with the **Update** button on the start screen.
 
 Prefer no installer? Download **XboxViewerApp-win-Portable.zip**, unzip it anywhere and run `Xbox Viewer.exe`.
 
