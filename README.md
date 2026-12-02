@@ -31,7 +31,7 @@ Needs Windows 10 or 11 (64-bit) and a DirectX 11 graphics card. Remote Play uses
 | Upscaling | FSR 1, bicubic or bilinear to your screen; NVIDIA RTX Video Super Resolution when it's on in the NVIDIA app |
 | Frame generation | 2× or 4× in-between frames. Spots 30 fps games (sent twice at 60 Hz) and fills their real gap: 30 → 120 fps on a 120 Hz screen |
 | Picture | Sharpening, edge smoothing, brightness, contrast, saturation, black level, picture fit, output resolution |
-| Remote Play | Xbox.com Remote Play in the app, with Better xCloud; the sign-in is kept |
+| Remote Play | Xbox.com Remote Play in the app, with Better xCloud; the sign-in is kept. New and optional (Settings › Remote Play, or Ctrl+G): the stream's video through the same upscaling and frame generation as Capture Card |
 | Start screen | Status of the Xbox and the card, controller and battery, wake the Xbox |
 | Settings | Every option and every shortcut (Ctrl+, anywhere, or S in Capture Card), plus open the app's folder, check for updates, reset |
 | Capture cards | Finds a known card by name, else any video device that isn't a PC camera; pick another in Settings › Capture Card. Reconnects when the card is plugged back in |
